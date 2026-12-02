@@ -1,3 +1,5 @@
+<img src="./docs/assets/frame-logo.svg" width="84" alt="FRAME 로고">
+
 # FRAME · 사진에서 시작하는 촬영지 리서치
 
 **레퍼런스 사진 한 장으로 촬영 후보를 찾고, 위치·방향·판단 근거를 리포트에서 검토하는 로컬 웹 프로토타입입니다.**
